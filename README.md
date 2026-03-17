@@ -62,5 +62,5 @@ file-metadata-extractor/
 For authorized forensic and educational use only.
 👤 Author
 Sivani Sri.N 
-B Tech Cyber Forensics and Information Security 
+BTech Cyber Forensics and Information Security 
 LinkedIn: https://www.linkedin.com/in/sivani-sri-n-b135bb303?utm_source=share_via&utm_content=profile&utm_medium=member_android
